@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Test ETF A",
+    "isin": "TEST0001",
+    "ticker": "TST1",
+    "exchange": "XETRA",
+    "ter": 0.15,
+    "holdingsCount": 100
+  },
+  {
+    "name": "Test ETF B",
+    "isin": "TEST0002",
+    "ticker": "TST2",
+    "exchange": "LSE",
+    "ter": 0.25,
+    "holdingsCount": 200
+  }
+]
